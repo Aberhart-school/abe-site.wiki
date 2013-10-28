@@ -28,6 +28,8 @@ content
 
 copyright
 
+copyright-frame
+
 ### F
 footer
 
