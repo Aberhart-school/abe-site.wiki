@@ -8,7 +8,9 @@ rightmenuborder
 
 ### S
 simpleTabs
+
 simpleTabsNavigation
+
 simpleTabsContent
 
 ***
