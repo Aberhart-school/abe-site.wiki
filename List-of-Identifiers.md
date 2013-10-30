@@ -6,6 +6,10 @@ Sort of self-explanatory, just a list of identifiers that have been used so that
 ### R
 rightmenuborder
 
+### S
+simpleTabs
+simpleTabsNavigation
+simpleTabsContent
 
 ***
 
