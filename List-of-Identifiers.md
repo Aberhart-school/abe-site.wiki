@@ -71,6 +71,8 @@ socialmediaborder
 
 socialmediacontent
 
+studentbulletin
+
 ### T
 topmenu
 
