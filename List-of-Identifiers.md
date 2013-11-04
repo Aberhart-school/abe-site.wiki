@@ -56,6 +56,8 @@ linksmenu
 newslist
 
 
+newsheader
+
 ### P
 phoneNumbers
 
