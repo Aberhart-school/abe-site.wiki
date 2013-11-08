@@ -9,6 +9,9 @@ CSIcalendar
 ### F
 fullscreeniframe
 
+### L
+landscapeiframe
+
 ### R
 rightmenuborder
 
