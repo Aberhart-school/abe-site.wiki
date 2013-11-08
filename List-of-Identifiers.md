@@ -6,6 +6,9 @@ Sort of self-explanatory, just a list of identifiers that have been used so that
 ### C
 CSIcalendar
 
+### F
+fullscreeniframe
+
 ### R
 rightmenuborder
 
