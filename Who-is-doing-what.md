@@ -1,4 +1,4 @@
 ### thirstyice
-working on the main home page
+Working on the athletics department
 
 adding links to the template
