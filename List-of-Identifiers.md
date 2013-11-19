@@ -6,8 +6,7 @@ Sort of self-explanatory, just a list of identifiers that have been used so that
 ### C
 CSIcalendar
 
-### D
-departmentHeader
+centerAlign
 
 ### F
 fullscreeniframe
@@ -24,6 +23,9 @@ simpleTabs
 simpleTabsNavigation
 
 simpleTabsContent
+
+### T
+teamImage
 
 ***
 
