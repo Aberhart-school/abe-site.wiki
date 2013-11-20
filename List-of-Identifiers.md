@@ -8,6 +8,8 @@ CSIcalendar
 
 centerAlign
 
+centerAlignImage
+
 ### F
 fullscreeniframe
 
