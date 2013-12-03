@@ -59,6 +59,9 @@ footer
 
 footers
 
+### G
+guidanceTeam
+
 ### H
 helpmenu
 
