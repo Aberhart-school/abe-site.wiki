@@ -79,6 +79,9 @@ newslist
 
 newsheader
 
+### O
+otherCommunityResources
+
 ### P
 phoneNumbers
 
