@@ -1,8 +1,8 @@
-### Folder paths
+#### Folder paths
 Should match the links followed to arrive at a page  
 For example, to reach the athletics section you hover over departments, then click on athletics; So the folder path is /departments/athletics/
 
-#####Time/Date
+####Time/Date
 When using dates, follow ISO:8601 (YYYY-MM-DD)  
 When using time, use 24h clock times followed by "h" (Preferred) OR include AM/PM  
 DO NOT use 12h time without including AM/PM  
