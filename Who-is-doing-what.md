@@ -1,2 +1,2 @@
 ### thirstyice
-Working on the athletics department
+Working on the guidance/registration department
