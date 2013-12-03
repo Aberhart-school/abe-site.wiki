@@ -60,7 +60,7 @@ footer
 footers
 
 ### G
-guidanceTeam
+guidanceAbout
 
 ### H
 helpmenu
