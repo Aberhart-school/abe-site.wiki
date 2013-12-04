@@ -10,6 +10,8 @@ centerAlign
 
 centerAlignImage
 
+contentSection
+
 ### F
 fullscreeniframe
 
