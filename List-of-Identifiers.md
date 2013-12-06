@@ -18,6 +18,9 @@ fullscreeniframe
 ### L
 landscapeiframe
 
+### N
+newsList
+
 ### R
 rightmenuborder
 
@@ -73,13 +76,6 @@ leftmenu
 leftside
 
 linksmenu
-
-
-### N
-newslist
-
-
-newsheader
 
 ### O
 otherCommunityResources
