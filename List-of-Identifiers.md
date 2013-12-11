@@ -4,101 +4,103 @@ Sort of self-explanatory, just a list of identifiers that have been used so that
 ## CLASSES
 
 ### C
-CSIcalendar
+CSIcalendar  
 
-centerAlign
+centerAlign  
 
-centerAlignImage
+centerAlignImage  
 
-contentSection
+contentSection  
 
 ### F
-fullscreeniframe
+feedburnerFeedBlock  
+feedTitle  
+fullscreeniframe  
 
 ### L
-landscapeiframe
+landscapeiframe  
 
 ### N
-newsList
+newsList  
 
 ### R
-rightmenuborder
+rightmenuborder  
 
 ### S
-simpleTabs
+simpleTabs  
 
-simpleTabsNavigation
+simpleTabsNavigation  
 
-simpleTabsContent
+simpleTabsContent  
 
 ### T
-teamImage
+teamImage  
 
 ***
 
 ## IDs
 
 ### A
-abe_header
+abe_header  
 
-address
+address  
 
-areamenuborder
+areamenuborder  
 
 ### B
-border
+border  
 
 ### C
-cbe_header
+cbe_header  
 
-coachList
+coachList  
 
-content
+content  
 
-copyright
+copyright  
 
-copyright-frame
+copyright-frame  
 
 ### F
-footer
+footer  
 
-footers
+footers  
 
 ### G
-guidanceAbout
+guidanceAbout  
 
 ### H
-helpmenu
+helpmenu  
 
 ### L
-leftmenu
+leftmenu  
 
-leftside
+leftside  
 
-linksmenu
+linksmenu  
 
 ### O
-otherCommunityResources
+otherCommunityResources  
 
 ### P
-phoneNumbers
+phoneNumbers  
 
 ### R
-rightlinksborder
+rightlinksborder  
 
-rightside
+rightside  
 
 ### S
-socialmediaborder
+socialmediaborder  
 
-socialmediacontent
+socialmediacontent  
 
-studentbulletin
+studentbulletin  
 
 ### T
-topmenu
+topmenu  
 
-twitterlogo
+twitterlogo  
 
 ### Y
-youtubelogo
+youtubelogo  
