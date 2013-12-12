@@ -5,11 +5,8 @@ Sort of self-explanatory, just a list of identifiers that have been used so that
 
 ### C
 CSIcalendar  
-
 centerAlign  
-
 centerAlignImage  
-
 contentSection  
 
 ### F
@@ -28,9 +25,7 @@ rightmenuborder
 
 ### S
 simpleTabs  
-
 simpleTabsNavigation  
-
 simpleTabsContent  
 
 ### T
@@ -42,9 +37,7 @@ teamImage
 
 ### A
 abe_header  
-
 address  
-
 areamenuborder  
 
 ### B
@@ -52,18 +45,13 @@ border
 
 ### C
 cbe_header  
-
 coachList  
-
 content  
-
 copyright  
-
 copyright-frame  
 
 ### F
 footer  
-
 footers  
 
 ### G
@@ -74,9 +62,7 @@ helpmenu
 
 ### L
 leftmenu  
-
 leftside  
-
 linksmenu  
 
 ### O
@@ -87,19 +73,14 @@ phoneNumbers
 
 ### R
 rightlinksborder  
-
 rightside  
 
 ### S
-socialmediaborder  
-
 socialmediacontent  
-
 studentbulletin  
 
 ### T
 topmenu  
-
 twitterlogo  
 
 ### Y
