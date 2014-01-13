@@ -4,9 +4,9 @@ Sort of self-explanatory, just a list of identifiers that have been used so that
 ## CLASSES
 
 ### B
-bx-viewport 
-bx-wrapper 
-bxslider 
+bx-viewport  
+bx-wrapper  
+bxslider  
 
 ### C
 CSIcalendar  
