@@ -3,6 +3,11 @@
 Sort of self-explanatory, just a list of identifiers that have been used so that there are no duplicates
 ## CLASSES
 
+### B
+bx-viewport 
+bx-wrapper 
+bxslider 
+
 ### C
 CSIcalendar  
 centerAlign  
