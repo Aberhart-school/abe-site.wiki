@@ -1,4 +1,4 @@
 ### thirstyice
-Working on the guidance/registration department
+Working on "about" section
 
-Implementing rss
+Maintaining main page
