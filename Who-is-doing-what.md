@@ -1,5 +1,5 @@
 ### thirstyice
-working on student activities
+working on departments
 
 ### gjwehnes
 Working on "about" section (parent council)
