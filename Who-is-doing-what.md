@@ -1,8 +1,8 @@
 ### thirstyice
-working on departments (sciences, social studies, special education)
+working on departments (phys. ed)
 
 ### owenThiessen
-working on departments (languages, math, and phys. ed)
+working on departments (languages, math)
 
 ### gjwehnes
 Working on "about" section (parent council)
