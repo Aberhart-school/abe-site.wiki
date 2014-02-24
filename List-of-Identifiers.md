@@ -11,7 +11,8 @@ bxslider
 ### C
 CSIcalendar  
 centerAlign  
-centerAlignImage  
+centerAlignImage 
+contactList   
 contentSection  
 
 ### F
