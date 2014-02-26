@@ -8,3 +8,7 @@ When using time, use 24h clock times followed by "h" (Preferred) OR include AM/P
 DO NOT use 12h time without including AM/PM  
 Correct: 1800h, 600h, 6:00h, 6:00AM, 6:00PM  
 Incorrect: 18:00, 1800PM, 6:00, etc.
+
+#### Content slider
+Importing a pdf within the content slider causes extreme lag and layout issues.  
+So don't
