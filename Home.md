@@ -2,7 +2,7 @@ Welcome to the abe-site wiki!
 
 [List of identifiers](https://github.com/thirstyice/abe-site/wiki/List-of-Identifiers)
 
-[Things that we use that belong to other people](https://github.com/thirstyice/abe-site/wiki/Who-is-doing-what)
+[Things that we use that belong to other people (Thanks to)](https://github.com/thirstyice/abe-site/wiki/Things-that-belong-to-others)
 
 [Guidelines](https://github.com/thirstyice/abe-site/wiki/Guidelines)
 
