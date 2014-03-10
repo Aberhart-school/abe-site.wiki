@@ -7,7 +7,7 @@ the sliding content panel on the main page
 http://bxslider.com/
 
 ## Simple tabs
-All the tabbed views
+All the tabbed views  
 http://fotis.co/projects/simpletabs/
 
 ## Mozilla
