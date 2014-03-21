@@ -17,7 +17,7 @@ So don't
 Four levels of navigation exist within the website
 * Top navigation bar: should contain super-categories - that is, each item here should naturally group between 3 and 7 categories 
 * Left navigation bar (area menu): Should provide categories that naturally describe organizational units within the school (departments, clubs, events). No theoretical limit on how many categories can be listed here, but in practice more than 12 should indicate that the category can and should be subdivided
-* Sub-categories (sub-items which appear when hovering over area menu): Should contain specific information 
+* Sub-categories (sub-items which appear when hovering over area menu): Each item should contain specific information. Again, only 3-7 items should be included. 
 * Tabs within a page: should only be used when related documents are to be presented within iframes (i.e. when the user may switch back and forth between documents)
 
 
