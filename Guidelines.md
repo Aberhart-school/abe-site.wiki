@@ -9,6 +9,11 @@ DO NOT use 12h time without including AM/PM
 Correct: 1800h, 600h, 6:00h, 6:00AM, 6:00PM  
 Incorrect: 18:00, 1800PM, 6:00, etc.
 
+####Headers and text
+Use h2 as the page header, and h3 as the section headers. Both should be left-justified.
+Only use section headers if there are actually more than two seperate sections on the page that require a header. If it is at all unclear on which page the user is, then include a page header.
+Pages do not need headers if they display a document which itself already contains a header
+
 #### Content sliders
 Importing a pdf within the content slider causes extreme lag and layout issues.  
 So don't
