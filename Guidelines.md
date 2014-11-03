@@ -11,7 +11,7 @@ Correct: 1800h, 600h, 6:00h, 6:00AM, 6:00PM
 Incorrect: 18:00, 1800PM, 6:00, etc.
 
 ### Headers and text
-Use h2 as the page header, and h3 as the section headers. Both should be left-justified.
+Use h2 as the page header, and h3 as the section headers.
 Only use section headers if there are actually more than two separate sections on the page that require a header. If it is at all unclear on which page the user is, then include a page header.
 Pages do not need headers if they display a document which itself already contains a header
 
@@ -24,7 +24,7 @@ Four levels of navigation exist within the website
 #### Areas:
 These divide information based on target audience and/or type of information. These areas will be largely static.
 #### Categories:
-These subdivide the area. Categories should naturally describe organizational units within the school (departments, clubs, events). There is no theoretical limit on how many categories can be listed here, but in practice more than 12 should indicate that the category can and should be split.
+These subdivide the area. Categories should naturally describe organizational units within the parent area (individual departments, clubs, events). There is no theoretical limit on how many categories can be listed here, but in practice more than 12 should indicate that the parent area can and should be split.
 #### Sub-categories:
 If several categories are closely related, they can be implemented as sub-categories. A category should have only 3-7 items; anything more indicates that the parent category is too broad and should be split.
 #### Page
@@ -33,9 +33,10 @@ Should generally only be used as the last level of navigation (i.e. if sub-categ
 
 This navigation translates to the interface as follows:
 #### Top navigation bar:
-should contain all areas
+Contains all areas
 #### Left navigation bar (area menu):
-Contains categories specific to the current area. Sub-categories appear when hovering over categories in left navigation bar).
+Contains categories specific to the current area. Sub-categories appear when hovering over categories in left navigation bar.
 #### Pages:
 for each category or sub-category, exactly one page should exist. There should be no navigation between pages that do not use the top or left navigation bars.
 #### Tabs within a page:  
+The contents of a tab should not be a duplicate of a separate page
