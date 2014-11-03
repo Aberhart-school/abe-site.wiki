@@ -7,5 +7,3 @@ Welcome to the abe-site wiki!
 [Guidelines](https://github.com/thirstyice/abe-site/wiki/Guidelines)
 
 [TODO](https://github.com/thirstyice/abe-site/issues?direction=asc&labels=update&page=1&sort=created&state=open)
-
-[Temporary Items](https://github.com/thirstyice/abe-site/wiki/Temporary-Items)
