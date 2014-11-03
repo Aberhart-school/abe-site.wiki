@@ -1,5 +1,6 @@
 # List of used ids/classes
 =
+## This is wildly outdated
 Sort of self-explanatory, just a list of identifiers that have been used so that there are no duplicates
 ## CLASSES
 
