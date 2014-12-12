@@ -13,3 +13,7 @@ http://fotis.co/projects/simpletabs/
 ## Mozilla
 Displaying pdfs  
 http://mozilla.github.io/pdf.js/
+
+## Scott Schiller
+Snowy magic  
+http://schillmania.com/projects/snowstorm/
