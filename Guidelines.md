@@ -13,7 +13,8 @@ Incorrect: 18:00, 1800PM, 6:00, etc.
 ### Headers and text
 Use h2 as the page header, and h3 as the section headers.
 Only use section headers if there are actually more than two separate sections on the page that require a header. If it is at all unclear on which page the user is, then include a page header.
-Pages do not need headers if they display a document which itself already contains a header
+Pages do not need headers if they display a document which itself already contains a header.  
+Links to external websites should be marked as such, and should not open in a new window/tab.
 
 ### Content sliders
 Importing a pdf within the content slider causes extreme lag and layout issues.  
@@ -22,7 +23,7 @@ So don't
 ### Navigation
 Four levels of navigation exist within the website
 #### Areas:
-These divide information based on target audience and/or type of information. These areas will be largely static.
+These divide information based on type of information. These areas will be static.
 #### Categories:
 These subdivide the area. Categories should naturally describe organizational units within the parent area (individual departments, clubs, events). There is no theoretical limit on how many categories can be listed here, but in practice more than 12 should indicate that the parent area can and should be split.
 #### Sub-categories:
