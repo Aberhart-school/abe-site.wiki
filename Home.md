@@ -1,6 +1,6 @@
 Welcome to the abe-site wiki!
 
-[List of identifiers](https://github.com/thirstyice/abe-site/wiki/List-of-Identifiers)
+[Code guidelines](https://github.com/thirstyice/abe-site/wiki/Code-guidelines)
 
 [UI guidelines](https://github.com/thirstyice/abe-site/wiki/UI-guidelines)
 
