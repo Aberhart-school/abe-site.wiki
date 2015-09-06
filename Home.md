@@ -6,4 +6,4 @@ Welcome to the abe-site wiki!
 
 [Things that we use that belong to other people (Thanks to)](https://github.com/thirstyice/abe-site/wiki/Things-that-belong-to-others)
 
-[TODO](https://github.com/thirstyice/abe-site/issues?direction=asc&labels=update&page=1&sort=created&state=open)
+[TODO](https://github.com/thirstyice/abe-site/issues?direction=asc&page=1&sort=created&state=open)
