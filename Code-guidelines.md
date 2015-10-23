@@ -5,7 +5,7 @@ For example, to reach the film fest page you click on student activities, then c
 
 ##Commit Messages
 
-When making a commit, the commit message should be brief but informative. Github recommends less than 50 characters, any more than 80 and the message will be cut off. If more information is neccesary, running `git commit` without `-m` will open a text editor where the first line is the main message, and all subsequent lines are the extended description.  
+When making a commit, the commit message should be brief but informative. Github recommends less than 50 characters, any more than ~~80~~ (actually slightly less, say 65) and the message will be cut off. If more information is neccesary, running `git commit` without `-m` will open a text editor where the first line is the main message, and all subsequent lines are the extended description.  
 
 For example:  
 `Completed minor fixes for issue #42. Re-factored files for fees and transit to their own folder in response to issue #52.` is too long. (on a side note, this should have been two commits, one for #42 and one for #52)  
