@@ -15,9 +15,9 @@ On the other hand:
 
 `Updated registration guide, issue #20` is an example of a good commit message, both referencing the issue and giving a brief description of what actually happened.
 
-##Line length
+##Line length / inline tags
 
-Please limit line length to 80 characters where possible  
+Please limit line length to 80 characters where possible, and only use inline tags on single lines  
 See [[here|Line length example]] for some explanation and examples  
 
 ##Copyright
