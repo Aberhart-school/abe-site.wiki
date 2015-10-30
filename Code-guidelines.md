@@ -15,10 +15,17 @@ On the other hand:
 
 `Updated registration guide, issue #20` is an example of a good commit message, both referencing the issue and giving a brief description of what actually happened.
 
-##More
+##Line length
+
+Please limit line length to 80 characters where possible  
+See [[here|Line length example]] for some explanation and examples  
+
+##Copyright
 
 When you drastically change a file, you can (and should) add your name to the copyright header of that file  
 Please use tabs instead of spaces for indenting  
 All code should be optimized for readability  
+
+##Questions
 
 If you have any questions, feel free to post an issue with the 'question' label
