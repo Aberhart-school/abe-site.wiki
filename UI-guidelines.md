@@ -11,7 +11,9 @@ Incorrect: 18:00, 1800PM, 6:00, etc.
 
 Use h2 as the page header, and h3 as the section headers.
 Only use section headers if there are actually more than two separate sections on the page that require a header. If it is at all unclear on which page the user is, then include a page header.
-Pages do not need headers if they display a document which itself already contains a header.  
+Pages do not need headers if they display a document which itself already contains a header.
+
+### Links
 Links to external websites should be marked as such, and should not open in a new window/tab.
 
 ### Content sliders
